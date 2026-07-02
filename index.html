@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FiveM Mods Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <h1>🔥 FiveM Mods Store</h1>
+
+    <div class="header-center">
+    <input type="text" id="searchInput" placeholder="Search Vehicles, Mods, Graphics...">
+    <div class="dropdown" id="searchDropdown">
+        <ul class="categories">
+            <li data-cat="vehicle">Vehicles
+                <ul class="types">
+                    <li>Cars</li>
+                    <li>Trucks</li>
+                    <li>Boats</li>
+                    <li>Helicopter</li>
+                    <li>Planes</li>
+                    <li>Cycle</li>
+                    <li>Bike</li>
+                    <li>Police Car</li>
+                </ul>
+            </li>
+            <li data-cat="mods">Mods
+                <ul class="types">
+                    <li>Arcade</li>
+                    <li>Nightclub</li>
+                    <li>Casino</li>
+                    <li>Appartment</li>
+                    <li>House</li>
+                    <li>Villa</li>
+                    <li>Hanger</li>
+                    <li>Bunker</li>
+                    <li>MC Club</li>
+                    <li>CEO Business</li>
+                    <li>Vehicle Warehouse</li>
+                    <li>CEO Office</li>
+                    <li>Mansion</li>
+                    <li>Secret Bunker</li>
+                    <li>Secter Base</li>
+                    <li>Cocaine Business</li>
+                    <li>Weed Farm</li>
+                    <li>Counterfeit Cash Factory</li>
+                    <li>Meth Lab</li>
+                    <li>Fake ID Business</li>
+                </ul>
+            </li>
+            <li data-cat="graphics">Graphics
+                <ul class="types">
+                    <li>Roads</li>
+                    <li>Street Lights</li>
+                    <li>Maps</li>
+                    <li>Weather</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    <button onclick="performSearch()">Search</button>
+</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Mods</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="cursor-glow"></div>
+
+    <section class="hero">
+        <h2>Premium GTA 5 FiveM Mods</h2>
+        <p>Best Quality Scripts, Cars & Maps</p>
+        <button onclick="scrollToMods()">Browse Mods</button>
+    </section>
+
+    <section class="mods" id="mods">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x180" alt="Mod">
+            <h3>Police Job Script</h3>
+            <p>Advanced ESX/QBCore Compatible Script</p>
+            <span>₹999</span>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x180" alt="Mod">
+            <h3>Custom Car Pack</h3>
+            <p>50+ High Quality Addon Cars</p>
+            <span>₹1499</span>
+            <button onclick="buyNow()">Buy Now</button>
+        </div>
+    </section>
+
+    <section class="subscribe">
+    <h2>Subscribe To Our Updates</h2>
+    <p>Get notified about new FiveM Mods & Offers</p>
+
+    <div class="subscribe-box">
+        <input type="email" id="emailInput" placeholder="Enter your email">
+        <button onclick="sendEmail()">Subscribe</button>
+    </div>
+
+    <p class="subscribe-msg" id="subscribeMsg"></p>
+</section>
+
+    <footer>
+        <p>© 2026 FiveM Mods Store | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
