@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===== BACKGROUND ===== */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("https://images.unsplash.com/photo-1614850523011-8f49ffc73908?fm=jpg&q=60&w=3000&auto=format&fit=crop") center/cover no-repeat;
+    filter: blur(8px) brightness(0.6);
+    z-index: -2;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 30, 0.6);
+    z-index: -1;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    gap: 15px;
+}
+
+header h1 {
+    color: #00bfff;
+    font-weight: 600;
+    flex: 1 1 auto;
+    min-width: 180px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+/* ===== HEADER SEARCH ===== */
+.header-center {
+    display: flex;
+    flex: 2 1 300px;
+    max-width: 400px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.header-center input {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+}
+
+.header-center input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+.header-center button {
+    padding: 0 20px;
+    border: none;
+    background: #00bfff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-center button:hover {
+    background: #009acd;
+}
+
+/* Responsive: small screens */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header-center {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+/* ===== HERO ===== */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 12px 35px;
+    border-radius: 30px;
+    border: none;
+    background: #00bfff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #009acd;
+}
+
+/* ===== MODS SECTION ===== */
+.mods {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+/* ===== GLASS CARD ===== */
+.card {
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(40px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card span {
+    display: block;
+    margin: 10px 0;
+    font-size: 18px;
+    color: #00bfff;
+}
+
+.card button {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #00bfff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #009acd;
+}
+
+/* ===== SMART HOVER EFFECT ===== */
+.mods:hover .card {
+    opacity: 0.6;
+    transform: scale(0.92);
+}
+
+.mods .card:hover {
+    opacity: 1;
+    transform: translateY(-15px) scale(1.08);
+}
+
+/* ===== SUBSCRIBE SECTION ===== */
+.subscribe {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.subscribe h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subscribe p {
+    opacity: 0.8;
+}
+
+.subscribe-box {
+    margin-top: 25px;
+}
+
+.subscribe-box input {
+    padding: 12px 20px;
+    width: 280px;
+    border-radius: 25px 0 0 25px;
+    border: none;
+    outline: none;
+}
+
+.subscribe-box button {
+    padding: 12px 25px;
+    border-radius: 0 25px 25px 0;
+    border: none;
+    background: #00bfff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-box button:hover {
+    background: #009acd;
+}
+
+.subscribe-msg {
+    margin-top: 15px;
+    color: #00ffcc;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.08);
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ===== CURSOR GLOW ===== */
+.cursor-glow {
+    position: fixed;
+    width: 480px;
+    height: 480px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle,
+        rgba(255,255,255,0.15) 0%,
+        rgba(255,255,255,0.08) 35%,
+        rgba(255,255,255,0.04) 55%,
+        transparent 75%);
+    filter: blur(60px);
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    mix-blend-mode: screen;
+}
+
+.header-center {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    flex: 2 1 300px;
+    max-width: 400px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+}
+
+.header-center input {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.header-center input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+.header-center button {
+    padding: 0 20px;
+    border: none;
+    background: #00bfff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-center button:hover {
+    background: #009acd;
+}
+
+/* Dropdown styles */
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,50,0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 0 0 15px 15px;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.dropdown ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.dropdown ul.categories > li {
+    padding: 12px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    position: relative;
+}
+
+.dropdown ul.categories > li:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.types {
+    display: none;
+    list-style: none;
+    padding-left: 20px;
+}
+
+.types li {
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.types li:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Expanded input */
+.header-center.expanded {
+    max-width: 500px;
+}
+.dropdown.show {
+    max-height: 400px;
+    opacity: 1;
+}
